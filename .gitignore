@@ -205,11 +205,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
-*.fits
-*.FITS
-*.fit
-*.FIT
-*.fts
-*.FTS
-*.pkl
+#Astro ignore
+# *.fits
+# *.FITS
+# *.fit
+# *.FIT
+# *.fts
+# *.FTS
+# *.pkl
 
